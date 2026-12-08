@@ -1,0 +1,19 @@
+justmaybeit. portfolio asset guide
+
+Included original images:
+- assets/starbucks-beyond-the-cup.webp (provided in the current chat)
+- assets/7up-refresh-repeat.webp (provided in the current chat)
+- assets/7up-library-version.png (additional saved 7UP version)
+
+The following archive projects are included as text-led preview cards until their original artwork files can be exported/added:
+- Sergio Ramos: A Football Legacy
+- Porsche 911 GT3 in Smoky Studio
+- Chase the Sun: Golden Horizon
+- Royal Enfield Hunter 350: Ride Further
+- Hello Autumn: A Misty Triptych
+- Dear Nature, Life's Beauty Collage
+- The Empty Bench Poster
+
+To add a project image, place the image in assets/ and replace that project's placeholder block in index.html with an img element.
+The Who Cares? item was intentionally excluded because it was identified as Pinterest inspiration rather than original work.
+Before publishing, replace hello@example.com with the portfolio owner's preferred contact email.
